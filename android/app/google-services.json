@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424986604668",
+    "project_id": "myregistrationapp-436ff",
+    "storage_bucket": "myregistrationapp-436ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424986604668:android:8b32d0ac6e7261786e05f9",
+        "android_client_info": {
+          "package_name": "com.student.regform.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8uADs4nSVGn2dPmFRLX9fR_cH2wvWT-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
