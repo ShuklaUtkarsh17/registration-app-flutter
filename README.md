@@ -1,4 +1,4 @@
-# myapp
+# MyRegistrationApp
 
 A new Flutter project.
 
